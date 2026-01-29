@@ -1,0 +1,14 @@
+/Users/V-Personal/M3 Lab/bin/Debug/net10.0/M3Lab
+/Users/V-Personal/M3 Lab/bin/Debug/net10.0/M3Lab.deps.json
+/Users/V-Personal/M3 Lab/bin/Debug/net10.0/M3Lab.runtimeconfig.json
+/Users/V-Personal/M3 Lab/bin/Debug/net10.0/M3Lab.dll
+/Users/V-Personal/M3 Lab/bin/Debug/net10.0/M3Lab.pdb
+/Users/V-Personal/M3 Lab/obj/Debug/net10.0/M3Lab.GeneratedMSBuildEditorConfig.editorconfig
+/Users/V-Personal/M3 Lab/obj/Debug/net10.0/M3Lab.AssemblyInfoInputs.cache
+/Users/V-Personal/M3 Lab/obj/Debug/net10.0/M3Lab.AssemblyInfo.cs
+/Users/V-Personal/M3 Lab/obj/Debug/net10.0/M3Lab.csproj.CoreCompileInputs.cache
+/Users/V-Personal/M3 Lab/obj/Debug/net10.0/M3Lab.dll
+/Users/V-Personal/M3 Lab/obj/Debug/net10.0/refint/M3Lab.dll
+/Users/V-Personal/M3 Lab/obj/Debug/net10.0/M3Lab.pdb
+/Users/V-Personal/M3 Lab/obj/Debug/net10.0/M3Lab.genruntimeconfig.cache
+/Users/V-Personal/M3 Lab/obj/Debug/net10.0/ref/M3Lab.dll
